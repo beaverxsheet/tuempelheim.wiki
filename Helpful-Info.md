@@ -1,0 +1,1 @@
+* When making expanding dynamic lists, put a VContainer in a Scrollcontainer. Make sure to check "expand" on both of their Size flags
