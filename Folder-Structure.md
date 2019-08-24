@@ -6,6 +6,7 @@ Tümpelheim uses a folder system so that the entire project does not completely 
   * Player
   * TilesetScenes
   * Misc
+  * RawAssets
 * Assets
   * Sounds
     * PlayerSounds
@@ -21,3 +22,5 @@ Tümpelheim uses a folder system so that the entire project does not completely 
     * Gridmap
     * Meshlib
 * Scripts
+  * Chat
+  * NPC
